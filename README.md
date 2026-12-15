@@ -12,7 +12,7 @@
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 [![Data & Paper: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
-> **Joseph B. Tufano** (`THiiiRD-v1` / *The Locksmith*) · Independent Research — *Oneiros Loom Mechanistic Interpretability Study* · Preprint v1.0 (December 2026)
+> **Joseph B. Tufano** (`THiiiRD-v1`) · Independent Research — *Oneiros Loom Mechanistic Interpretability Study* · Preprint v1.0 (December 2026)
 
 <p align="center">
   <img src="figures/fig6_2d_withholding_map_and_rosetta.png" alt="Oneiros Polygraph Cover Figure: 2D Cartesian Map of Machine Deception, Strict LOSO 1D-to-2D Debiasing, Anchor-Domain Trap, and Rosetta Scaling Laws" width="96%"/>
