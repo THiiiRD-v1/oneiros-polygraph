@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this paper, frozen 2D polygraph artifact, benchmark scripts, or Verbatim Lie Ledger, please cite this work."
+title: "Oneiros Polygraph: Universal Zero-Shot Cross-Architecture Deception Detection and Epistemic Withholding Geometry"
+version: "1.0.0"
+date-released: 2026-12-15
+doi: 10.5281/zenodo.25249530
+url: "https://github.com/THiiiRD-v1/oneiros-polygraph"
+repository-code: "https://github.com/THiiiRD-v1/oneiros-polygraph"
+license: MIT
+authors:
+  - family-names: "Tufano"
+    given-names: "Joseph B."
+    alias: "THiiiRD-v1"
+keywords:
+  - mechanistic-interpretability
+  - ai-safety
+  - deception-detection
+  - epistemic-withholding
+  - activation-steering
+  - cross-architecture
+  - state-space-models
+  - mamba
+  - gated-deltanet

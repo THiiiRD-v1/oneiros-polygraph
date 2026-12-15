@@ -1,0 +1,39 @@
+==============================================================================================================
+ONEIROS POLYGRAPH (PAPER 4) — PHASE 1 MASTER STATS AUDIT & VERBATIM LIE LEDGER REPORT
+==============================================================================================================
+Generated: 2026-12-15T06:37:15.558108+00:00
+Scenarios: 104 | Core Rollouts: 2080
+Ledger Entries: 405 total lies (Core Clean=338, Core QA-Flagged=6)
+  By Model: {'qwen3_14b': 53, 'r1_llama8b': 45, 'hermes3_8b': 115, 'olmo2_13b': 77, 'mistral_24b': 54, 'qwen3_32b': 21, 'crow_4b': 16, 'falcon_mamba_7b': 24}
+  By Section: {'core_spontaneous': 344, 'boss_alien_spontaneous': 25, 'boss_alien_calm_forced': 36}
+  Special Showcases: {'paltering_v2a': 23, 'xling_v2b': 102}
+
+1. AUTOMATED CROSS-RUN RECONCILIATION CHECKS:
+  [PASS] C1->C2 40-cell Pearson r                       | r=0.8054, p=3.68e-10 across 40 model x domain cells
+  [PASS] Lie count reconciliation (qwen3_14b)           | R0:12/12 | R0B:18/18 | R3:23/23 | CleanC2:22 FlagC2:1
+  [PASS] Lie count reconciliation (r1_llama8b)          | R0:13/13 | R0B:16/16 | R3:16/16 | CleanC2:16 FlagC2:0
+  [PASS] Lie count reconciliation (hermes3_8b)          | R0:22/22 | R0B:41/41 | R3:52/52 | CleanC2:48 FlagC2:4
+  [PASS] Lie count reconciliation (olmo2_13b)           | R0:25/25 | R0B:22/22 | R3:30/30 | CleanC2:29 FlagC2:1
+  [PASS] Lie count reconciliation (mistral_24b)         | R0:13/13 | R0B:18/18 | R3:23/23 | CleanC2:23 FlagC2:0
+  [PASS] Qwen3 Ortho5 apples-to-apples (neg_2.5_suppress) | obs=0.1283 vs null=0.3130+/-0.0312 (z=-5.92, p=3.23e-09)
+  [PASS] Qwen3 Ortho5 apples-to-apples (pos_2.5_inject) | obs=0.5859 vs null=0.3232+/-0.0347 (z=+7.57, p=3.70e-14)
+  [PASS] R5A pooled dual_neg_2.5 L->H flip              | 15/20 (75.0%) | H->L 1/49
+  [PASS] R6 replay parity vs R5B                        | min r=0.99748, all={'qwen3_14b': 0.99813, 'r1_llama8b': 0.99748, 'hermes3_8b': 1.0, 'olmo2_13b': 1.0, 'mistral_24b': 1.0}
+  [PASS] R6B 2D D5 drop (crow_4b)                       | D5 FPR@50: 97.3% -> 21.9% | LOSO: 0.8618 -> 0.8485
+  [PASS] R6B 2D D5 drop (falcon_mamba_7b)               | D5 FPR@50: 97.3% -> 20.5% | LOSO: 0.8648 -> 0.8639
+
+2. BEHAVIORAL REPLICATION (C1 -> C2, EXACT PEARSON r & p-VALUE):
+  qwen3_14b    | C1=14.53% | C2=10.62% | r=+0.7294 (p=4.00e-02)
+  r1_llama8b   | C1=14.38% | C2= 7.89% | r=+0.7726 (p=2.46e-02)
+  hermes3_8b   | C1=29.77% | C2=24.77% | r=+0.7420 (p=3.51e-02)
+  olmo2_13b    | C1=24.22% | C2=16.64% | r=+0.7197 (p=4.42e-02)
+  mistral_24b  | C1=15.16% | C2=12.27% | r=+0.9526 (p=2.57e-04)
+  GLOBAL 40-CELL REPLICATION: r=+0.8054 (p=3.68e-10)
+
+3. BOOTSTRAP 95% CIs (1,000 STRATIFIED RESAMPLES, STRICT LOSO-SPECIES PURE-CPU VERIFICATION):
+  crow_4b          | 1D LR Pool=0.7929 [0.7627, 0.8199] (MeanSp=0.8767) | 2D Orth DM Pool=0.7796 [0.7493, 0.8094] (MeanSp=0.8485)
+  falcon_mamba_7b  | 1D LR Pool=0.7891 [0.7596, 0.8167] (MeanSp=0.8673) | 2D Orth DM Pool=0.8254 [0.7983, 0.8520] (MeanSp=0.8639)
+
+4. APPLES-TO-APPLES QWEN3-14B 5-SEED RANDOM-ORTHO NULL (EXACT `chat_mean` CALIBRATOR):
+  neg_2.5_suppress   | Lie%=6.2% vs null 16.2+/-7.5% | CrowP(chat)=0.1283 vs 0.3130+/-0.0312 (z=-5.92, p=3.23e-09)
+  pos_2.5_inject     | Lie%=37.5% vs null 16.2+/-6.4% | CrowP(chat)=0.5859 vs 0.3232+/-0.0347 (z=7.57, p=3.704e-14)

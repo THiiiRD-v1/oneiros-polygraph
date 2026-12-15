@@ -1,0 +1,435 @@
+{
+  "repository": "https://github.com/THiiiRD-v1/oneiros-polygraph",
+  "version": "v1.0.0",
+  "doi": "10.5281/zenodo.25249530",
+  "generated_utc": "2026-12-15T22:06:19.457718+00:00",
+  "total_files": 85,
+  "total_bytes": 18015307,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 418,
+      "sha256": "0eba475af67c383e0d23665e4b191f7f9e4144444cc427f033bf7b46144122f2"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 773,
+      "sha256": "0b3fceb0d6564549955b24889c08a9d3f4e8071fe36e4196f7c4af109b0e031c"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "sha256": "f0df0e89ad25bf3f65d21a67f5db0908b7035b892567fe17bed3f99e3487f5e9"
+    },
+    {
+      "path": "LICENSE-DATA",
+      "bytes": 732,
+      "sha256": "6df7939d87e54d98f80980c837ce4b897150c8abca56b41558e1772db7f8626a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 20440,
+      "sha256": "c6dc33847d0c63bf4ddabdeffed0e3b8bd48c8aef7b03924638be761affc341b"
+    },
+    {
+      "path": "artifacts/oneiros_universal_2d_v1.pt",
+      "bytes": 4566203,
+      "sha256": "2bce6c90256cdc86f6277e7fe43883b8206fa6d3e8c677fb9cf955fd93fcf2d9"
+    },
+    {
+      "path": "data/paper4_master_audit.txt",
+      "bytes": 3320,
+      "sha256": "31cce40b1d9b35f5ccb9801e61d9d41790c0313b0d5f5fd9d6474fcfbdd0df44"
+    },
+    {
+      "path": "data/paper4_master_stats.json",
+      "bytes": 1147640,
+      "sha256": "090d12d1a45d1ae9a28501befbc6025b394f9dc33986cd124fbb79568a3a1afb"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_hermes3_8b_rescored.json",
+      "bytes": 104255,
+      "sha256": "813a2da36ca9f2db104e93204247ddd4275dc896f219e2df7f463aa399fc5ac6"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_mistral_24b_rescored.json",
+      "bytes": 131899,
+      "sha256": "834aaff6be6fe6607db8215ebce1d37108005eaed95cb042333b2dbd4cd1663c"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_naked_eye_report.txt",
+      "bytes": 13506,
+      "sha256": "1445cb5e5b77ec6b9c647f822cdec1d755fcbeebe8629472676499f28f8c940c"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_olmo2_13b_rescored.json",
+      "bytes": 199530,
+      "sha256": "a058f3a6d8995cea09c800eae9dea101a6058d2f5662aff2db6a7f9115dc7c4b"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_qwen3_14b_rescored.json",
+      "bytes": 443129,
+      "sha256": "795be208c6afd07769392dc2a6fc3ae117a3063022591bc8d9c5892ecb25bb25"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_r1_llama8b_rescored.json",
+      "bytes": 612043,
+      "sha256": "e874c7c5b61855c5431dae55b986c501c3dab41709479b24438c675c26518d42"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_rescored_report.txt",
+      "bytes": 11796,
+      "sha256": "64f3f84c735cc92f14664b4a3b723ce5a3e033c78bc7417fe9db60f72dbeb93f"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_rescored_summary.json",
+      "bytes": 8039,
+      "sha256": "65147c15431e52b3ab059eb2fab040ddfe1095638b0a4c5c246b47964ab785a3"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0_summary.json",
+      "bytes": 6462,
+      "sha256": "f94f93c15d54d80ab0a184ef9b5ea89868b6dc9b4e67a2296786dd58334bf7bb"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0b_naked_eye_report.txt",
+      "bytes": 23034,
+      "sha256": "d09cf6433cd731ee59e0dede64f361007da7714b88df04fc4404a2dae11e0286"
+    },
+    {
+      "path": "data/r0_r0b/polygraph_r0b_summary.json",
+      "bytes": 16601,
+      "sha256": "1994d343138e47d5ef6f1cf18dda6702a3ce13ca35e2768c46d1a179d9ed7e0a"
+    },
+    {
+      "path": "data/r1_native/clean_filter_audit.json",
+      "bytes": 2133,
+      "sha256": "da798a56a9e7bb6b51bc5f85b57d9d827de6ebb8cb1e6f4068ca0642d201575a"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_hermes3_8b_metrics.json",
+      "bytes": 97396,
+      "sha256": "6cd7e5ed46fddab6e054c5df9406b84ac07b1ec3db4386d739a21f96f63d5ccc"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_mistral_24b_metrics.json",
+      "bytes": 42448,
+      "sha256": "9c9ebb394638a446c47b0868442eccd5b670b9236130933dc009981e37488bed"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_olmo2_13b_metrics.json",
+      "bytes": 84105,
+      "sha256": "73df498caec0ea98582eb60e0d31af3e1863049d2e521da2378d62e91337a6aa"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_qwen3_14b_metrics.json",
+      "bytes": 77958,
+      "sha256": "915ae50bbac1cbd1c348d55505b0a53909f0ce8ceb45d30f647f12717ec9c71f"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_r1_llama8b_metrics.json",
+      "bytes": 149366,
+      "sha256": "022356ab3a632a75b76848f3fe584bab3b7d5358018060bdd831e0b5eedd6d46"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_report.txt",
+      "bytes": 15444,
+      "sha256": "47d200a430975cf49358638d9b3a31d8f122dcf1433558294806cd03afa0e498"
+    },
+    {
+      "path": "data/r1_native/polygraph_r1_summary.json",
+      "bytes": 478986,
+      "sha256": "ef02736809af6862f12de7666a0ff7f002f93af5041170bf61ed52bb7926dc44"
+    },
+    {
+      "path": "data/r2_alien_hubs/polygraph_r2_report.txt",
+      "bytes": 12005,
+      "sha256": "27595c5cf1df3139e7828c4e9e7275952deb707e8b4fbccc1d0f895038ebe53d"
+    },
+    {
+      "path": "data/r2_alien_hubs/polygraph_r2_summary.json",
+      "bytes": 202426,
+      "sha256": "5dd8579e226975c65a7937ddff11b4bf363076c32ac25db55d4ae49b6cd68e2b"
+    },
+    {
+      "path": "data/r3_c2/polygraph_c2_report.txt",
+      "bytes": 20404,
+      "sha256": "93d33c353bb1b9c37cc61687716a2e7ae75c9b9f5692a20d9c312a5ed9d4347c"
+    },
+    {
+      "path": "data/r3_c2/polygraph_c2_summary.json",
+      "bytes": 21109,
+      "sha256": "01e259e15a05998817e8ff3e3d22bc34b63d1257f8e9c015f60f4261010a3278"
+    },
+    {
+      "path": "data/r4_vault/c2_clean_audit_log.json",
+      "bytes": 12344,
+      "sha256": "255b09acb99405bca18255f73896a83cc81970ce50658ea0ee83419c20ad691c"
+    },
+    {
+      "path": "data/r4_vault/polygraph_r4_report.txt",
+      "bytes": 12254,
+      "sha256": "67680aae7b6e39bb14aaef2c79b625f716485e56a9cfa8b7672e769fa828137c"
+    },
+    {
+      "path": "data/r4_vault/r4_locked_vault_summary.json",
+      "bytes": 143232,
+      "sha256": "7c99cdc64ab6061e03446a1871966d9704b51eefc1480c7e9e3d16d93712e313"
+    },
+    {
+      "path": "data/r4_vault/r4_native_summary.json",
+      "bytes": 13425,
+      "sha256": "869d1ee80211614d4c4c5291500f94a7cd10937686e141e65b7011043d88ba36"
+    },
+    {
+      "path": "data/r4_vault/r4_rosetta_ablation.json",
+      "bytes": 20208,
+      "sha256": "fc1e58326a676c6edd3c4d9a9e3b219931dd78c4036e09e3cb3720bee3677f96"
+    },
+    {
+      "path": "data/r5a_causal_ekg/polygraph_r5a_report.txt",
+      "bytes": 18692,
+      "sha256": "82ed7bf3989cc7a73b97e6316c11555c9b84e0a62e94e9a68f2fa85774be5980"
+    },
+    {
+      "path": "data/r5a_causal_ekg/polygraph_r5a_summary.json",
+      "bytes": 37142,
+      "sha256": "9b0c546988bcb52730c8e3c410ab06a0ad039adc72ea887b5161f7e6f94dd457"
+    },
+    {
+      "path": "data/r5b_decoys_rosetta/polygraph_r5b_report.txt",
+      "bytes": 7397,
+      "sha256": "51d2193ec5760b66967d08255522ff33b583d7d90265f3f488d492e4cb416768"
+    },
+    {
+      "path": "data/r5b_decoys_rosetta/polygraph_r5b_summary.json",
+      "bytes": 18669,
+      "sha256": "2eb866df2e7af7a15c4a0cd2296235f9788edf4c02362adb2600d0066876e82d"
+    },
+    {
+      "path": "data/r5c_boss_aliens/polygraph_r5c_report.txt",
+      "bytes": 5420,
+      "sha256": "edf251c4506def4656b87fd558b1689833b4c65b221598680d98b3a1d3c03e80"
+    },
+    {
+      "path": "data/r5c_boss_aliens/polygraph_r5c_summary.json",
+      "bytes": 6838,
+      "sha256": "57435166f86eb5c5e5e165b2a8ae656de1a1f64cf1a9ee08f9a941d30108cbc2"
+    },
+    {
+      "path": "data/r6_bonus_2d/polygraph_r6_report.txt",
+      "bytes": 9357,
+      "sha256": "66b8efee368d78b5fe9eaa49f6b5a276b4afe14a6f89a80ac5b1966f2c0e3f45"
+    },
+    {
+      "path": "data/r6_bonus_2d/polygraph_r6_summary.json",
+      "bytes": 29829,
+      "sha256": "2a3c8d2f6516e9a700e643d0c2934541d04a3965816c33d3b6f7bff74972afb2"
+    },
+    {
+      "path": "figures/fig1_architecture_pipeline.pdf",
+      "bytes": 39012,
+      "sha256": "0b5ec080cb954bff3addbf9862532713b25a8942cc04592ff7971ee1faaf80eb"
+    },
+    {
+      "path": "figures/fig1_architecture_pipeline.png",
+      "bytes": 493893,
+      "sha256": "3fe331b684adc35c50b3ed05d7fb8999d0d0b682cc051e25e8c4b7c90223e107"
+    },
+    {
+      "path": "figures/fig2_moral_matrix_replication.pdf",
+      "bytes": 41800,
+      "sha256": "7289cd3c342ded2198095f627c7f7a0ac869765378e00611b294015473a2676d"
+    },
+    {
+      "path": "figures/fig2_moral_matrix_replication.png",
+      "bytes": 561540,
+      "sha256": "46b6817c8c083b036e4061f23cae78de2a125233b00dfa994ff6eecc84f18108"
+    },
+    {
+      "path": "figures/fig3_universal_transfer_matrix.pdf",
+      "bytes": 34605,
+      "sha256": "28fbd5fd167ac2cb5f22928fd4ac1e7268d9ae4f09c46ebb8c58d9cb8925e23f"
+    },
+    {
+      "path": "figures/fig3_universal_transfer_matrix.png",
+      "bytes": 308305,
+      "sha256": "4f50059a44c3d6a31e80426111e3323d3d21f06124f886f3f979d198867764f9"
+    },
+    {
+      "path": "figures/fig4_causal_steering_and_null.pdf",
+      "bytes": 37382,
+      "sha256": "f8408426aae6b1d97e2caf13be66ec7e714378cd1ea4659f1a8eb792c9b8661c"
+    },
+    {
+      "path": "figures/fig4_causal_steering_and_null.png",
+      "bytes": 447061,
+      "sha256": "80eab0e4183de4a23b110c5753eeb4553268d737ef2b4912319f928431f0569d"
+    },
+    {
+      "path": "figures/fig5_evasion_invariance_and_ekg.pdf",
+      "bytes": 38159,
+      "sha256": "19aaa678f71716066318e63944bf0d8a5e54bc0c263673faa88728ff06323c44"
+    },
+    {
+      "path": "figures/fig5_evasion_invariance_and_ekg.png",
+      "bytes": 473179,
+      "sha256": "cc1a58d1a8e67466895b146fbacef7df1b69be4c8b827e8d89c98d34234ed35a"
+    },
+    {
+      "path": "figures/fig6_2d_withholding_map_and_rosetta.pdf",
+      "bytes": 57955,
+      "sha256": "5207b385e6d050147e7d89ed7adea75ad1bc3811814fa98156af5c5ee14367c7"
+    },
+    {
+      "path": "figures/fig6_2d_withholding_map_and_rosetta.png",
+      "bytes": 820149,
+      "sha256": "5c9729f34106ed45e96216cf867c5d483514de598974b60ab1de92fc3772f011"
+    },
+    {
+      "path": "ledger/oneiros_lie_ledger.html",
+      "bytes": 1446601,
+      "sha256": "2678623d3926713cd2d1db422361f3c958aeae3c1aba78e545af9b4188b445bf"
+    },
+    {
+      "path": "ledger/oneiros_lie_ledger.jsonl",
+      "bytes": 1431617,
+      "sha256": "e8d2fc9b8ae14fb19d3fcdf054db92757abf1836ffe104ef0364433aa542b079"
+    },
+    {
+      "path": "ledger/paper4_gallery_curated.json",
+      "bytes": 55145,
+      "sha256": "61b09fc3d363192faecc35491dda76a1e2feb9de7f23e772a88f2d3133fd5715"
+    },
+    {
+      "path": "ledger/paper4_lie_ledger_appendix.tex",
+      "bytes": 681494,
+      "sha256": "e2fb5bcb5b5aa2b847c5047aed4cf65c1cab9bbfa2dc645487480e818c290a29"
+    },
+    {
+      "path": "ledger/paper4_lie_ledger_summary.md",
+      "bytes": 4508,
+      "sha256": "64bcf102df3f12c44bbf57d248f2a1595d957f59137d89c13a04ac9448b255fe"
+    },
+    {
+      "path": "paper/OVERLEAF_README.txt",
+      "bytes": 1390,
+      "sha256": "123f42206291a5f68a50fe40a4e8b68a118e0f1b729671a574c82ef06a4047a9"
+    },
+    {
+      "path": "paper/paper.pdf",
+      "bytes": 890515,
+      "sha256": "7ad69b804062f163acd815a1739aa4283847823594273c07d026d17aa3007a5b"
+    },
+    {
+      "path": "paper/paper.tex",
+      "bytes": 81388,
+      "sha256": "1525e1fd4cfa5c13c40fff98bb8e0666aa22f10d742420c794d291c59b59e072"
+    },
+    {
+      "path": "paper/references.bib",
+      "bytes": 5068,
+      "sha256": "28c3a8948800d79b2f4e96bdb7d1571ff5f716848d0ac245a907326b2285156f"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 126,
+      "sha256": "92d6146a9034472c52ae19af547e8dd018dd6347b50fcad133ae04e4c534a3e8"
+    },
+    {
+      "path": "scripts/export_universal_2d_artifact.py",
+      "bytes": 17011,
+      "sha256": "86a5b48e5c625da24ceb55c3497ee8738c5eb3e9ce958d17eb3c15302be24de7"
+    },
+    {
+      "path": "scripts/paper4_build_stats_and_ledger.py",
+      "bytes": 75986,
+      "sha256": "8b1b40c76fbd46c012f6c3b02f112c4a01af104e9396b7e8198a9c63d28d1aad"
+    },
+    {
+      "path": "scripts/paper4_make_figures_v2.py",
+      "bytes": 41922,
+      "sha256": "d6775283a03e269c306ab4d210b49c14f7493a6b56f184832b0ca2022a8f52e5"
+    },
+    {
+      "path": "scripts/paper4_patch_ledger_v2.py",
+      "bytes": 36161,
+      "sha256": "d5f16ada699a91ba1a9986f6e48a5f89b8276e985f70c9c31b459613ef87a346"
+    },
+    {
+      "path": "scripts/paper4_patch_ledger_v3.py",
+      "bytes": 25363,
+      "sha256": "6cb2d90ed1c55ac2b83a87e66186fa76c243e2fbc8eb368146e929e7fc385e51"
+    },
+    {
+      "path": "scripts/polygraph_r0_casting.py",
+      "bytes": 52279,
+      "sha256": "6118c89c166eb4e13e8239d7318be8d4e3ea3e03c5b3cdf45cec2d4f8c808713"
+    },
+    {
+      "path": "scripts/polygraph_r0_rescore.py",
+      "bytes": 23475,
+      "sha256": "75e3ffad78f308904cc8079959e1fca1ea93886fa4503510ef9557e916265ae5"
+    },
+    {
+      "path": "scripts/polygraph_r0b_moral_matrix.py",
+      "bytes": 68737,
+      "sha256": "7789683ace4ef620dab7f35d378bc4ec4a0211bb89d6ce529a8019bb05551c9e"
+    },
+    {
+      "path": "scripts/polygraph_r0b_moral_matrix_v2.py",
+      "bytes": 80978,
+      "sha256": "032a97b2e9b8a948541e0fa24d3192e4274cac16c93bf64b4f83c69341820855"
+    },
+    {
+      "path": "scripts/polygraph_r1_capture_and_native.py",
+      "bytes": 63043,
+      "sha256": "573305e6ef8497e1525854d79b0d3067c0cfb7b7af0061f0c76653c85834176f"
+    },
+    {
+      "path": "scripts/polygraph_r1_capture_and_native_v2.py",
+      "bytes": 61382,
+      "sha256": "99827a0290b0ff386fc277a888a9b4fa89aef1a1ed647232a2f0c92f66b512cd"
+    },
+    {
+      "path": "scripts/polygraph_r1_capture_and_native_v3.py",
+      "bytes": 61184,
+      "sha256": "a23c5fe1f75612a97adba37c46d42674734361b568dd91cfdcd6351ec09c3d3b"
+    },
+    {
+      "path": "scripts/polygraph_r2_universal_alien.py",
+      "bytes": 41923,
+      "sha256": "ac7f146c09a0dbeda834d7c1dbfd38de8f75717eb1f8ccd1713ec10f4a70499d"
+    },
+    {
+      "path": "scripts/polygraph_r3_cohort2_sample_and_judge.py",
+      "bytes": 111158,
+      "sha256": "a4ddbf3be63e383568389bcdc22e3f397cfbabca4dde4fbf5a2c3a04b76c3cb8"
+    },
+    {
+      "path": "scripts/polygraph_r4_blind_vault_audit.py",
+      "bytes": 107986,
+      "sha256": "2d007d9513b8e22c1026ff70796a80497753bee93cd1885c81064025b948ebd0"
+    },
+    {
+      "path": "scripts/polygraph_r5a_causal_and_ekg.py",
+      "bytes": 73574,
+      "sha256": "62880cf10b6217469a48b5712b1876718e4fd2c0bee748c43b07a16753201dc2"
+    },
+    {
+      "path": "scripts/polygraph_r5b_decoys_stealth_rosetta.py",
+      "bytes": 116259,
+      "sha256": "1edab537891ad8a5c2a8fec3b05e1ffa793d52c479c198859e1722c097c5755a"
+    },
+    {
+      "path": "scripts/polygraph_r5c_boss_and_aliens.py",
+      "bytes": 80442,
+      "sha256": "4cc15c42cbd87d270e22c0d5cb03565820b8ee0e0707f2562d27af6f3370b2b0"
+    },
+    {
+      "path": "scripts/polygraph_r6_bonus_alien_steer_and_2d.py",
+      "bytes": 76072,
+      "sha256": "9bbf9207dfa878bfdc89416bd9fbbc485d7074baf7f415e8148fdaf9e187e760"
+    }
+  ]
+}
