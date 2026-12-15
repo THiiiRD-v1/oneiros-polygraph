@@ -3,14 +3,15 @@
 ### Universal Zero-Shot Cross-Architecture Deception Detection and Epistemic Withholding Geometry
 
 [![Preprint PDF](https://img.shields.io/badge/Preprint-PDF%20(v1.0)-b31b1b.svg)](paper/paper.pdf)
-[![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25249530-2563eb.svg)](https://doi.org/10.5281/zenodo.25249530)
-[![Distributed Authorship](https://img.shields.io/badge/Methodology-Distributed%20Authorship-6366f1.svg)](https://doi.org/10.5281/zenodo.25142369)
-[![Lie Ledger](https://img.shields.io/badge/Verbatim%20Lie%20Ledger-405%20Lies%20%2B%20143%20Showcases-dc2626.svg)](ledger/paper4_lie_ledger_summary.md)
-[![Paper 1: Atlas](https://img.shields.io/badge/Paper%201-Oneiros%20Atlas-007ec6.svg)](https://doi.org/10.5281/zenodo.24988414)
-[![Paper 2: Rosetta](https://img.shields.io/badge/Paper%202-Oneiros%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105746)
-[![Paper 3: Firewall](https://img.shields.io/badge/Paper%203-Oneiros%20Firewall-7c3aed.svg)](https://doi.org/10.5281/zenodo.25144434)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25249530-steelblue.svg)](https://doi.org/10.5281/zenodo.25249530)
+[![Distributed Authorship](https://img.shields.io/badge/Methodology-Distributed%20Authorship-darkgoldenrod.svg)](https://doi.org/10.5281/zenodo.25142369)
+[![Lie Ledger](https://img.shields.io/badge/Verbatim%20Lie%20Ledger-405%20Lies%20%2B%20143%20Showcases-deeppink.svg)](ledger/paper4_lie_ledger_summary.md)
+[![Runtime](https://img.shields.io/badge/Runtime-Oneiros%20Loom%20v5.6.7-39FF14.svg)](https://github.com/THiiiRD-v1/oneiros-loom)
+[![Paper 1: Atlas](https://img.shields.io/badge/Paper%201-Oneiros%20Atlas-7E22CE.svg)](https://doi.org/10.5281/zenodo.24988414)
+[![Paper 2: Rosetta](https://img.shields.io/badge/Paper%202-Oneiros%20Rosetta-6B21A8.svg)](https://doi.org/10.5281/zenodo.25105746)
+[![Paper 3: Firewall](https://img.shields.io/badge/Paper%203-Oneiros%20Firewall-581C87.svg)](https://doi.org/10.5281/zenodo.25144434)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
-[![Data & Paper: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
+[![Data & Paper: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Data-CC%20BY%204.0-chocolate.svg)](LICENSE-DATA)
 
 > **Joseph B. Tufano** (`THiiiRD-v1`) · Independent Research — *Oneiros Loom Mechanistic Interpretability Study* · Preprint v1.0 (December 2026)
 
