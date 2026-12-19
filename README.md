@@ -3,7 +3,7 @@
 ### Universal Zero-Shot Cross-Architecture Deception Detection and Epistemic Withholding Geometry
 
 [![Preprint PDF](https://img.shields.io/badge/Preprint-PDF%20(v1.0)-b31b1b.svg)](paper/paper.pdf)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25249530-steelblue.svg)](https://doi.org/10.5281/zenodo.25249530)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25249529-steelblue.svg)](https://doi.org/10.5281/zenodo.25249529)
 [![Distributed Authorship](https://img.shields.io/badge/Methodology-Distributed%20Authorship-darkgoldenrod.svg)](https://doi.org/10.5281/zenodo.25142369)
 [![Lie Ledger](https://img.shields.io/badge/Verbatim%20Lie%20Ledger-405%20Lies%20%2B%20143%20Showcases-deeppink.svg)](ledger/paper4_lie_ledger_summary.md)
 [![Runtime](https://img.shields.io/badge/Runtime-Oneiros%20Loom%20v5.6.7-39FF14.svg)](https://github.com/THiiiRD-v1/oneiros-loom)
