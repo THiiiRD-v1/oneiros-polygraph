@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this paper, frozen 2D polygraph artifact, benchmark scripts, or Verbatim Lie Ledger, please cite this work."
 title: "Oneiros Polygraph: Universal Zero-Shot Cross-Architecture Deception Detection and Epistemic Withholding Geometry"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-15
 doi: 10.5281/zenodo.25249530
 url: "https://github.com/THiiiRD-v1/oneiros-polygraph"
